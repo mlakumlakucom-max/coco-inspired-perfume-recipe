@@ -14,7 +14,7 @@ Oils, in drops: Sicilian orange 18, bergamot 12, May rose 14, jasmine 12, lychee
 Use 1–2 sprays. Patch-test inside elbow 24h; stop if irritated. Keep from eyes, flame, children — alcohol is flammable. Citrus can sun-sensitise: don't spray before sun.`;
 
 const length = [...recipe].length;
-if (length < 1 || length > 800) {
+if (!recipe.trim() || length < 1 || length > 800) {
   throw new Error(`entry must be 1-800 characters, got ${length}`);
 }
 
