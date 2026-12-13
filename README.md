@@ -1,8 +1,8 @@
 # Coco-Inspired Perfume Recipe
 
-![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)
-![rank](https://make.fun/badge/mlakumlakucom-max/coco-inspired-perfume-recipe/rank.svg)
-![reward](https://make.fun/badge/mlakumlakucom-max/coco-inspired-perfume-recipe/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/mlakumlakucom-max/coco-inspired-perfume-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/mlakumlakucom-max/coco-inspired-perfume-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 A tiny Node 22 program that writes one short, beginner-friendly DIY perfume
 recipe to `/output/entry.txt` (1–800 characters, as the contest gate requires).
